@@ -58,38 +58,36 @@ class HardwareManager:
 
         logger.info(f"Executando Hardware -> Alvo: [{nome_exibicao}] | Ação: [{acao.upper()}]")
 
-        sucessos = 0
-        for dev in alvos_finais:
+        import concurrent.futures
+
+        def disparar_dispositivo(dev):
             try:
                 device = self._get_device_connection(dev)
-                if not device:
-                    continue
-
+                if not device: return False
                 dps_index = dev['dps']
-
                 if acao == "on":
                     device.set_value(dps_index, True)
                     logger.info(f" {dev['nome']} -> LIGADO")
-                    sucessos += 1
                 elif acao == "off":
                     device.set_value(dps_index, False)
                     logger.info(f" {dev['nome']} -> DESLIGADO")
-                    sucessos += 1
                 elif acao == "toggle":
                     status = device.status()
                     if status and 'dps' in status and dps_index in status['dps']:
-                        esta_ligado = status['dps'][dps_index]
-                        novo_estado = not esta_ligado
+                        novo_estado = not status['dps'][dps_index]
                         device.set_value(dps_index, novo_estado)
-                        estado_str = "LIGADO" if novo_estado else "DESLIGADO"
-                        logger.info(f" {dev['nome']} -> {estado_str} (Toggle)")
-                        sucessos += 1
-                    else:
-                        logger.warning(f" {dev['nome']} -> Sem resposta de status para Toggle.")
+                        logger.info(f" {dev['nome']} -> {'LIGADO' if novo_estado else 'DESLIGADO'} (Toggle)")
+                    else: return False
+                return True
             except Exception as e:
-                logger.error(f" Falha em {dev['nome']}: Offline ou erro de rede. {e}")
+                logger.error(f" Falha em {dev['nome']}: {e}")
+                return False
 
-        return sucessos > 0
+        # Execução paralela para eliminar a latência de rede
+        with concurrent.futures.ThreadPoolExecutor() as executor:
+            results = list(executor.map(disparar_dispositivo, alvos_finais))
+        
+        return any(results)
 
 # Mantém a compatibilidade caso o script seja chamado via CLI por algum motivo
 if __name__ == "__main__":
