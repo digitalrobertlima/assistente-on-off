@@ -1,0 +1,25 @@
+# Environment variables
+.env
+devices.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Audio Temporaries
+*.wav
+*.mp3
+*.ogg
+
+# AI Models (Binaries)
+modelos_piper/
+*.onnx
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db

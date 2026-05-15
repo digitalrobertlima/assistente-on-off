@@ -1,0 +1,562 @@
+2026-05-15 01:56:01,097 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 01:56:01,098 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 01:56:01,098 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\modelos_piper\pt_BR-cadu-medium.onnx
+2026-05-15 01:56:01,098 [CRITICAL] Modelo Piper não encontrado em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\modelos_piper\pt_BR-cadu-medium.onnx
+2026-05-15 01:59:26,102 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 01:59:26,103 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 01:59:26,103 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 01:59:27,740 [INFO] Carregando modelo Whisper...
+2026-05-15 01:59:28,737 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 01:59:30,376 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 01:59:35,009 [INFO] Processing audio with duration 00:01.728
+2026-05-15 01:59:40,871 [INFO] Usuário: Noite sistema, vocês estão lá.
+2026-05-15 01:59:42,384 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 01:59:42,384 [INFO] Aguardando novos comandos...
+2026-05-15 01:59:48,828 [INFO] Processing audio with duration 00:02.368
+2026-05-15 01:59:52,537 [INFO] Usuário: desligue a luz do quarto orbit e liga o venho
+2026-05-15 01:59:54,476 [INFO] Aguardando novos comandos...
+2026-05-15 02:00:07,768 [INFO] Processing audio with duration 00:02.112
+2026-05-15 02:00:11,295 [INFO] Usuário: desligue a luz do quarto hobbit e...
+2026-05-15 02:00:17,685 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:00:17,686 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:00:17,686 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:00:17,886 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:00:18,287 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:00:18,287 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:00:18,510 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:00:18,911 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:00:18,911 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:00:19,077 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:00:19,478 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:00:19,478 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:00:19,884 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:00:20,285 [INFO] Voz M.E.S.A.: Luz do quarto desligada.
+2026-05-15 02:00:20,408 [INFO] Aguardando novos comandos...
+2026-05-15 02:02:17,223 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:02:17,224 [INFO] Sistema encerrado.
+2026-05-15 02:04:03,092 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:04:03,093 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:04:03,093 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:04:04,784 [INFO] Carregando modelo Whisper...
+2026-05-15 02:04:05,685 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:04:07,324 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:04:15,283 [INFO] Processing audio with duration 00:02.048
+2026-05-15 02:04:18,734 [INFO] Usuário: O tema ligue à luz do quarto Robert.
+2026-05-15 02:04:25,118 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 02:04:25,119 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:04:25,119 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:04:25,431 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:04:25,831 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:04:25,831 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:04:25,952 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:04:26,353 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:04:26,353 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:04:26,485 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:04:26,886 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:04:26,886 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:04:27,050 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:04:27,452 [INFO] Voz M.E.S.A.: Luz do quarto Robert ligada.
+2026-05-15 02:04:27,755 [ERROR] Falha na reprodução de áudio: 'str' object has no attribute 'setframerate'
+Traceback (most recent call last):
+  File "C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\src\core\main.py", line 118, in falar
+    voz_piper.synthesize_wav(texto_limpo, audio_file)
+  File "C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\venv\Lib\site-packages\piper\voice.py", line 407, in synthesize_wav
+    wav_file.setframerate(audio_chunk.sample_rate)
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'setframerate'
+2026-05-15 02:04:27,757 [INFO] Aguardando novos comandos...
+2026-05-15 02:04:33,653 [INFO] Processing audio with duration 00:01.664
+2026-05-15 02:04:37,051 [INFO] Usuário: o ventilador e...
+2026-05-15 02:04:38,247 [INFO] Aguardando novos comandos...
+2026-05-15 02:04:47,944 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:04:47,944 [INFO] Sistema encerrado.
+2026-05-15 02:05:13,207 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:05:13,208 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:05:13,208 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:05:15,180 [INFO] Carregando modelo Whisper...
+2026-05-15 02:05:16,275 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:05:17,990 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:05:26,593 [INFO] Processing audio with duration 00:06.272
+2026-05-15 02:05:30,448 [INFO] Usuário: sistema por favor, religue o ventilador e desligue a lâmpada do quarto hobbit.
+2026-05-15 02:05:42,470 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 02:05:42,471 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:05:42,471 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:05:42,886 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:05:43,288 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:05:43,288 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:05:43,575 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:05:43,976 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:05:43,976 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:05:44,155 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:05:44,557 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:05:44,557 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:05:45,124 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:05:45,525 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:05:45,525 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:05:45,525 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:05:45,762 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:05:46,163 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:05:46,163 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:05:46,635 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:05:47,036 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:05:47,036 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:05:47,184 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:05:47,585 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:05:47,585 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:05:48,055 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:05:48,456 [INFO] Voz M.E.S.A.: O ventilador está ligado. A luz do quarto de hobbit está desligada.
+2026-05-15 02:05:48,710 [ERROR] Falha na reprodução de áudio: 'str' object has no attribute 'setframerate'
+Traceback (most recent call last):
+  File "C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\src\core\main.py", line 118, in falar
+    voz_piper.synthesize_wav(texto_limpo, audio_file)
+  File "C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\venv\Lib\site-packages\piper\voice.py", line 407, in synthesize_wav
+    wav_file.setframerate(audio_chunk.sample_rate)
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'setframerate'
+2026-05-15 02:05:48,721 [INFO] Aguardando novos comandos...
+2026-05-15 02:05:59,187 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:05:59,188 [INFO] Sistema encerrado.
+2026-05-15 02:07:17,180 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:07:17,180 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:07:17,180 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:07:19,193 [INFO] Carregando modelo Whisper...
+2026-05-15 02:07:20,144 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:07:21,889 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:07:37,605 [INFO] Processing audio with duration 00:05.888
+2026-05-15 02:07:41,411 [INFO] Usuário: O sistema por favor desligue o ventilador e ligue a lâmpada do quarto hobbit.
+2026-05-15 02:07:55,690 [INFO] Ação confirmada: VENTILADOR -> OFF (Score: 100.0)
+2026-05-15 02:07:55,691 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:07:55,691 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:07:56,032 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:07:56,434 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:07:56,434 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:07:56,853 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:07:57,254 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:07:57,254 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:07:57,890 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:07:58,291 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:07:58,291 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:07:58,711 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:07:59,112 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 02:07:59,113 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:07:59,113 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:07:59,357 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:07:59,758 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:07:59,758 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:08:00,098 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:08:00,499 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:08:00,499 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:08:00,914 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:08:01,315 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:08:01,315 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:08:01,705 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:08:02,106 [INFO] Voz M.E.S.A.: O ventilador está desligado. A lâmpada do quarto hobbit está ligada.
+2026-05-15 02:08:07,917 [INFO] Aguardando novos comandos...
+2026-05-15 02:08:15,042 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:08:15,042 [INFO] Sistema encerrado.
+2026-05-15 02:12:13,565 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:12:13,565 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:12:13,565 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:12:15,146 [INFO] Carregando modelo Whisper...
+2026-05-15 02:12:16,080 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:12:17,655 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:12:43,228 [INFO] Processing audio with duration 00:24.832
+2026-05-15 02:12:48,394 [INFO] Usuário: 4, hardware managem é o que eu fiz casa ponto pai lembra que fazia tudo aí eu  mudei para hardware managem é tipo o controle hardware inicializando com  12 dispositivos carregando motor de voz piper que aquelas vozes que eu testei  ontem carregando modelo isper que é para reconhecer a voz
+2026-05-15 02:13:00,349 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:13:00,349 [INFO] Aguardando novos comandos...
+2026-05-15 02:13:43,901 [INFO] Processing audio with duration 00:43.584
+2026-05-15 02:13:56,631 [INFO] Usuário: achando que ele está decodificando minha voz lá na nuvem do Ragnfize.  Depois eu vou ter conferiço.  E no caso está armazenando também, né?  Pra salvar pra isso.  Pra o meu?  É isso.  Pra certeza, entendeu?  Vai desse modo?  Vai desse modo.  Aí ela vem com o HTTP 200, ok?  Que o Ragnfize está respondendo.  Sistema mesa online escutando.  Aí daqui pra frente você já conhece.  Esturando áudio, processando fala, processa.  Aí agora ela mostra o tempo.  Processa em áudio, width, duration.  24 segundos, tá vendo?  Usuário for hard, managem, etc.  Aí aqui agora ela vai falar.  Que eu vim te mostrar.
+2026-05-15 02:14:19,879 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:14:19,879 [INFO] Aguardando novos comandos...
+2026-05-15 02:14:25,498 [INFO] Processing audio with duration 00:05.632
+2026-05-15 02:14:28,912 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:14:28,912 [INFO] Sistema encerrado.
+2026-05-15 02:14:34,066 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:14:34,067 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:14:34,067 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:14:35,916 [INFO] Carregando modelo Whisper...
+2026-05-15 02:14:36,902 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:14:38,645 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:14:42,356 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:14:42,357 [INFO] Sistema encerrado.
+2026-05-15 02:14:47,707 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:14:47,708 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:14:47,708 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:14:49,499 [INFO] Carregando modelo Whisper...
+2026-05-15 02:14:50,437 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:14:52,209 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:15:10,358 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:15:10,358 [INFO] Sistema encerrado.
+2026-05-15 02:15:51,046 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:15:51,046 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:15:51,046 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:15:52,641 [INFO] Carregando modelo Whisper...
+2026-05-15 02:15:53,527 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:15:55,086 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:16:03,377 [INFO] Processing audio with duration 00:06.336
+2026-05-15 02:16:07,067 [INFO] Usuário: Boa noite sistema, ligue o ventilador e desligue a luz do quarto Robert.
+2026-05-15 02:16:14,540 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 02:16:14,541 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:16:14,541 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:16:14,744 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:16:15,146 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:16:15,146 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:16:15,441 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:16:15,842 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:16:15,842 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:16:16,048 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:16:16,448 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:16:16,448 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:16:16,574 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:16:16,975 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:16:16,975 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:16:16,975 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:16:17,152 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:16:17,553 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:16:17,553 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:16:17,753 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:16:18,154 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:16:18,154 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:16:18,340 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:16:18,742 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:16:18,742 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:16:19,453 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:16:19,854 [INFO] Aguardando novos comandos...
+2026-05-15 02:17:02,129 [INFO] Processing audio with duration 00:41.792
+2026-05-15 02:17:12,110 [INFO] Usuário: ele manda quatro vezes porque a luz várias vezes já não acendeu então eu tenho que mandar o mesmo  comando quatro vezes pra cada e tem entendeu aí tanto que ele aparece a quatro robert quatro robert  quatro robert ele mandou o comando quatro vezes a gente lá deu a gente lá deu a gente lá deu  entendeu ele mandou quatro vezes para que ela demora que ela está rodando pra funcionário  aí o que eu tenho que resolver aqui agora e fazer com que ela pare de capturar o áudio mandar tudo  para ir a eu tenho que começar a construir um mapa visual disso porque
+2026-05-15 02:17:35,092 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:17:35,093 [INFO] Aguardando novos comandos...
+2026-05-15 02:17:56,658 [INFO] Processing audio with duration 00:21.504
+2026-05-15 02:18:05,168 [INFO] Usuário: dependendo da qualidade da internet. Se o youtube fosse esperar você responder, olha eu  peguei o pacote, o vídeo não ia rolar, sabe? Então ele vai te mandando, o que você pede  de novo e ele te manda de novo. Então é mais fácil, né? Aqui...
+2026-05-15 02:18:17,116 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:18:17,116 [INFO] Aguardando novos comandos...
+2026-05-15 02:18:19,507 [INFO] Processing audio with duration 00:02.432
+2026-05-15 02:18:31,238 [INFO] Usuário: O que deu?
+2026-05-15 02:18:32,327 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:18:32,327 [INFO] Aguardando novos comandos...
+2026-05-15 02:21:12,826 [INFO] Processing audio with duration 02:40.512
+2026-05-15 02:22:26,780 [INFO] Usuário: e são os bons. O processamento e processo impronte 77 tokens tokens não necessariamente  palavras mas está bem próximo de ser palavras e não quer dizer que foram 77 palavras não  é isso processados né em 9 segundos está muito alto isso aqui entendeu esse modelo  retornou 8 tokens por segundo então em 9 segundos ele soltou 77 tokens gerado aqui  né um token em 2.4 3 segundos aí deu uma média porque uma coisa é processado outra  coisa é gerado processado é lei então ela leu 77 tokens em 9 segundos  isso tá vendo pra que que eu gastei 9 segundos do meu programa lendo uma coisa que  não tem nada que não é o comando é entendeu então isso aqui é um trem de  muito que resolver a ver não processando sem 154 tokens em 18 segundos então né aí  ela fala processei 8 tokens por segundo aí ela não tinha nada pra gerar ela gerou  uma única resposta tá vendo que é o no o vazio que eu ensinei pra ela ela  gastei um token gerado em 2.4 3 segundos aí aqui a média de geração o tempo que  ela gastou todos foi 11 segundos pra não fazer nada ela gastou o processamento  durante 1 segundo se ele go carro acelerou gastou gasolina e não fez nada  comparar comparar exatamente entendeu  ó eu tenho que resolver essa questão da gente tá conversando também e ele  capturar o áudio que o ideal seria eu mesmo não parar de falar eu simplesmente  já dá o comando aqui ligue a luz do quarto e desligue o ventilador só que ela  vai capturar o áudio quanto isso vai esperar finalizar tudo pra depois  reconhecer qual parte ao comando exatamente eu tenho muita coisa pra fazer  aí assim tá lindo mas tem muita coisa pra fazer  você quer igual a um papel aqui você eu queria que ela já ligasse entendeu é  entender não mas ele tá esperando ficar em silêncio um segundo e três ou  três agora você diminua para o segundo e meio eu tentei é aqui ó  silêncio durations é que a um pouco de cinco que zero a três  um segundo e meio muito
+2026-05-15 02:23:14,190 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:23:14,191 [INFO] Aguardando novos comandos...
+2026-05-15 02:23:54,930 [INFO] Processing audio with duration 00:40.768
+2026-05-15 02:24:04,463 [INFO] Usuário: o negócio abriria já tipo eu falaria ligar a televisão no youtube e aí ele  já clicaria no botão youtube do controle  não são tomações desse aluniverso fantástico  você vê que até agora não prestou atenção no ligar a lâmpada que eu falei  o que gastou muito texto gastou processamento 11 tokens por segundo  isso é boa velocidade pro meu computador de um tadinho é muito bom e só que  gerar está vendo ela é muito lenta 3 tokens por segundo 47 segundos no texto
+2026-05-15 02:24:27,767 [INFO] Aguardando novos comandos...
+2026-05-15 02:24:46,258 [INFO] Processing audio with duration 00:18.496
+2026-05-15 02:24:51,299 [INFO] Usuário: tem o carro e tem o motor.  Na verdade, os dois são motor.  É, os dois são motoristas.  Só são motoros diferentes, entendeu?  Só estão separados.  É.  Um é o motor de falar com o motorista e o outro é de escutar o motorista.
+2026-05-15 02:25:03,374 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:25:03,375 [INFO] Sistema encerrado.
+2026-05-15 02:25:12,619 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:25:12,619 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:25:12,619 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:25:14,384 [INFO] Carregando modelo Whisper...
+2026-05-15 02:25:15,514 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:25:17,193 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:25:23,302 [INFO] Processing audio with duration 00:04.800
+2026-05-15 02:25:27,153 [INFO] Usuário: Ligue a luz do quarto Robert e desligue o ventilador.
+2026-05-15 02:25:39,596 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 02:25:39,596 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:25:39,596 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:25:40,127 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:25:40,529 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:25:40,529 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:25:41,002 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:25:41,404 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:25:41,404 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:25:41,592 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:25:41,993 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:25:41,993 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:25:42,172 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:25:42,572 [INFO] Ação confirmada: VENTILADOR -> OFF (Score: 100.0)
+2026-05-15 02:25:42,572 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:25:42,572 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:25:43,554 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:25:43,955 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:25:43,955 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:25:44,065 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:25:44,466 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:25:44,466 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:25:44,792 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:25:45,193 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:25:45,193 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:25:45,603 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:25:46,005 [INFO] Voz M.E.S.A.: Luz do quarto Robert ligada. Ventilador desligado.
+2026-05-15 02:25:51,336 [INFO] Aguardando novos comandos...
+2026-05-15 02:25:54,667 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:25:54,667 [INFO] Sistema encerrado.
+2026-05-15 02:25:58,838 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:25:58,839 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:25:58,839 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:26:00,769 [INFO] Carregando modelo Whisper...
+2026-05-15 02:26:01,774 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:26:03,627 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:26:11,137 [INFO] Processing audio with duration 00:06.912
+2026-05-15 02:26:15,392 [INFO] Usuário: por favor desligue a luz do quarto Robert ligue o ventilador
+2026-05-15 02:26:27,892 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:26:27,892 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:26:27,893 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:26:28,555 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:26:28,956 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:26:28,956 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:26:29,303 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:26:29,709 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:26:29,709 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:26:29,971 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:26:30,372 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:26:30,372 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:26:30,885 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:26:31,287 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 02:26:31,287 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:26:31,287 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:26:31,682 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:26:32,084 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:26:32,084 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:26:32,194 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:26:32,596 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:26:32,596 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:26:32,928 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:26:33,329 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:26:33,329 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:26:33,692 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:26:34,094 [INFO] Voz M.E.S.A.: Luz do quarto Robert desligada. Ventilador ligado.
+2026-05-15 02:26:39,118 [INFO] Aguardando novos comandos...
+2026-05-15 02:27:01,978 [INFO] Processing audio with duration 00:22.656
+2026-05-15 02:27:07,808 [INFO] Usuário: Agora ele falou, ele falou.  Só que da hora ele não falou, ele falou a lâmpada acesa, mas não falou que o ventilador estava desligado.  Agora ele falou que tem que ver onde que ele capa.  Eu tenho que ver aonde que ele capa, a informação que está ventilado e está...  Falo contrário agora, óbvio, é um protetor.
+2026-05-15 02:27:30,027 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 02:27:30,027 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:27:30,027 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:27:30,405 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:27:30,806 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:27:30,806 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:27:30,980 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:27:31,381 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:27:31,381 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:27:31,582 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:27:31,983 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:27:31,983 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:27:32,308 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:27:32,709 [WARNING] Dispositivo 'protetor' desconhecido na lista. Ignorando.
+2026-05-15 02:27:32,709 [INFO] Voz M.E.S.A.: O ventilador está ligado. O protetor está ligado.
+2026-05-15 02:27:37,886 [INFO] Aguardando novos comandos...
+2026-05-15 02:27:44,317 [INFO] Processing audio with duration 00:04.224
+2026-05-15 02:27:48,248 [INFO] Usuário: Ligue a luz e desligue o ventilador.
+2026-05-15 02:28:00,983 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 02:28:00,984 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:28:00,984 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:28:01,473 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:28:01,874 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:28:01,874 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:28:02,268 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:28:02,669 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:28:02,669 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:28:02,872 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:28:03,273 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:28:03,273 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:28:03,670 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:28:04,071 [INFO] Ação confirmada: VENTILADOR -> OFF (Score: 100.0)
+2026-05-15 02:28:04,071 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:28:04,071 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:28:04,629 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:28:05,030 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:28:05,030 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:28:05,134 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:28:05,535 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:28:05,535 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:28:06,023 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:28:06,424 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:28:06,424 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 02:28:06,610 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 02:28:07,011 [INFO] Voz M.E.S.A.: Luz do quarto ligada. Ventilador desligado.
+2026-05-15 02:28:11,899 [INFO] Aguardando novos comandos...
+2026-05-15 02:28:19,807 [INFO] Processing audio with duration 00:06.720
+2026-05-15 02:28:23,807 [INFO] Usuário: Eu vou tentar esse modelo ele tem
+2026-05-15 02:28:25,268 [INFO] Aguardando novos comandos...
+2026-05-15 02:28:34,398 [INFO] Processing audio with duration 00:09.024
+2026-05-15 02:28:38,865 [INFO] Usuário: 2B eu acho que eles são dois bilhões de parâmetros eu vou tentar colocar o modelo de um bilhão de parâmetros  que vou tentar fazer isso com ele também
+2026-05-15 02:28:41,204 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:28:41,204 [INFO] Aguardando novos comandos...
+2026-05-15 02:31:25,027 [INFO] Processing audio with duration 02:43.840
+2026-05-15 02:32:28,523 [INFO] Usuário: entendeu? aqui ó ele tá gerando dois tokens por segundo uma velocidade média boa é  dez pra cima entendeu? do dez tokens por segundo  aqui ó entendendo ele tá entendendo rápido  vinte e cinco tokens por segundo mas pra pensar pra gerar resposta ele tá devagar  entendeu? esse pendimento é o que ele transcreve?  isso esse processado é esse texto que eu você é um sistema mesa um assistente  residencial de IA o usuário pedirá para ligar desligar os positivos retorne uma  lista de objetos de a som puros os positivos disponíveis a gente lá do  4 robo 4 Juliano Corredor escada garage varada regras importantes o campo alvo  deve ser exatamente um dos positivos da lista acima adapte o que o usuário pedir  para a lista se o usuário falar luz do 4 robert interna como 4 robert  se o usuário pedir para ligar duas coisas aí que eu ensinei pra ele  duas coisas retorne dois objetos na lista se for apenas conversa retorne  vazio que é uma lista vazia exemplo alvo 4 robert ação ó então eu  dei um exemplo pra ele perseguir seu comando isso é o meu comando resposta  então eu montei essa lógica pra ele entender como que eu penso  assim resposta a resposta é o campo que ele vai gerar luz do quarto  ligado algo ventilador ação ou resposta ventilador ligado então eu quero  que ele fala luz do quarto ligado o usuário aí 2b eu acho que ele  são 2 bilhões de parâmetros eu vou tentar colocar o modelo de um  bilhão de parâmetros que eu vou tentar fazer isso com ele também aí a  hora que eu falei assistente é aqui que ele vai responder então o max  context 2gb de memória que minha placa de vídeo não tem mais então ele  bem burrinho os contextos de hoje chegam mais de 32 mil 64 mil  no mac estúdio por exemplo com 64gb é 64 mil de contexto de  torfes não é muito grande é max length é 200 eu limito ele a 200  tokens pra não gerar ficar viajando maior né é a temperatura 01  justamente pra mim não ficar viajando mas se eu ficar por exemplo 09  na temperatura aí ele pode inventar o nome de uma lâmpada do nada  botam bem baixinho pra não inventar nada é esse top sequência  é onde que vai terminar que é o colchetzinho que eu aí com isso né
+2026-05-15 02:33:26,905 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:33:26,906 [INFO] Sistema encerrado.
+2026-05-15 02:34:24,224 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:34:24,224 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:34:24,224 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:34:26,235 [INFO] Carregando modelo Whisper...
+2026-05-15 02:34:27,410 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:34:29,084 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:34:40,241 [INFO] Processing audio with duration 00:10.560
+2026-05-15 02:34:44,793 [INFO] Usuário: Então ele vai que não.  Computador, por favor, desligue a luz do quarto Hobbit.  Ligue as luzes da varanda e ligue o ventilador.
+2026-05-15 02:35:04,468 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:35:04,468 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:35:04,469 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:35:04,715 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:35:05,116 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:35:05,116 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:35:05,493 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:35:05,895 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:35:05,895 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:35:06,293 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:35:06,694 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:35:06,694 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:35:06,895 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:35:07,296 [INFO] Ação confirmada: VARANDA -> ON (Score: 100.0)
+2026-05-15 02:35:07,296 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:35:07,297 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [ON]
+2026-05-15 02:35:07,481 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 02:35:09,484 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 02:35:11,494 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 02:35:16,476 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 02:35:16,969 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 02:35:17,370 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:35:17,370 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [ON]
+2026-05-15 02:35:19,646 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 02:35:21,658 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 02:35:23,674 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 02:35:23,754 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 02:35:24,051 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 02:35:24,453 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:35:24,453 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [ON]
+2026-05-15 02:35:24,609 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 02:35:26,616 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 02:35:28,625 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 02:35:28,683 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 02:35:28,881 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 02:35:29,282 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:35:29,282 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [ON]
+2026-05-15 02:35:29,329 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 02:35:31,337 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 02:35:31,489 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 02:35:31,666 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 02:35:31,865 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 02:35:32,266 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 02:35:32,266 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:35:32,266 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:35:32,465 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:35:32,866 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:35:32,866 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:35:33,485 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:35:33,886 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:35:33,886 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:35:34,081 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:35:34,482 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:35:34,482 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 02:35:34,882 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 02:35:35,284 [INFO] Voz M.E.S.A.: Luz do quarto desligada. Luzes da varanda ligadas. Ventilador ligado.
+2026-05-15 02:35:42,622 [INFO] Aguardando novos comandos...
+2026-05-15 02:37:48,879 [INFO] Processing audio with duration 02:06.080
+2026-05-15 02:38:24,467 [INFO] Usuário: Que isso meu filho, seu cara vai...  Nossa, isso!  Sem bravo, isso aqui é o estado da arte da coisa.  Nossa, sem bravo!  Depois você coloca um vídeozinho seu filho pra...  Sobra umas em velho dele!  Isso, maluco!  Dá licença, sonor!  Brinque comigo, grão!  Que demais, ó!  Demorou, cara!  Eu acho que assim, nossa...  Depois, ele vendo isso aqui,  talvez ele olhe pra programação de uma outra maneira.  Morreu?  Você tá louco? Você tá doido, gente?  Sem bravo!  Morre, que isso, cara!  Tem tudo aí, motor, tudo usando ali.  Sério, aqui que é o principal, né?  É, o que eu tenho que resolver,  esse gargalo da Iacque, que ainda tá pegando na situação.  Mas isso aí é um urlo pra quem chegou até aqui.  Isso!  Você vê que às vezes a minha ansiedade da plaquinha chegar  é absurda, mas por que eu não pedi a mão tu hoje pra pegar o negócio?  Até agora ela tá aqui parada.  Porque enquanto eu não resolvo o cérebro,  a placa não sabe fazer nada, entendeu?  Então é um negócio mais ou menos por aí.  Você vê ela, né?  Que uma ansiedade vê que...  como que ela é o tamanho que tem.  Que esse é o valor, né?  Então aí, depois é absorbo, que ela chegou lá,  aí, pro novo.  Se eu fiquei o tinta em cabeça da ela.  Ver o vídeo o tinta inteiro, no...  Quando fosse isso, eu tava lá,  você mandou mensagem.  Porque eu não sabia que você aí tá aqui.  De repente, levar o...  Eu sou melhor, porque eu já sou doido.  Você já sou doido, vai lá.  Não, vai aqui, vai lá.  Ah, não, não, de onde?  Para a queda, assim.  Não, não.  Não, já vongou um...  Não, não.
+2026-05-15 02:39:13,119 [INFO] Nenhum comando reconhecido no contexto.
+2026-05-15 02:39:13,120 [INFO] Aguardando novos comandos...
+2026-05-15 02:39:50,272 [INFO] Processing audio with duration 00:01.664
+2026-05-15 02:39:53,891 [INFO] Aguardando novos comandos...
+2026-05-15 02:40:07,552 [INFO] Processing audio with duration 00:10.560
+2026-05-15 02:40:12,605 [INFO] Usuário: Desenam, ligue a luz do quarto Robert, desligue a luz da escada e desligue a luz do corredor.  Também desligue as luz da varanda e da lavanderia.
+2026-05-15 02:40:43,098 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 02:40:43,098 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:40:43,099 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:40:43,509 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:40:43,910 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:40:43,910 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:40:44,110 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:40:44,511 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:40:44,511 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:40:44,873 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:40:45,274 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:40:45,274 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 02:40:45,600 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 02:40:46,001 [INFO] Ação confirmada: ESCADA -> OFF (Score: 100.0)
+2026-05-15 02:40:46,001 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:40:46,001 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 02:40:48,004 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 02:40:48,405 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:40:48,405 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 02:40:49,549 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 02:40:49,950 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:40:49,950 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 02:40:51,065 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 02:40:51,467 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:40:51,467 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 02:40:51,605 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 02:40:52,006 [INFO] Ação confirmada: CORREDOR -> OFF (Score: 100.0)
+2026-05-15 02:40:52,006 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:40:52,007 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 02:40:53,844 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 02:40:54,245 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:40:54,245 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 02:40:54,555 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 02:40:54,956 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:40:54,956 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 02:40:55,060 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 02:40:55,462 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:40:55,462 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 02:40:55,508 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 02:40:55,909 [INFO] Ação confirmada: VARANDA -> OFF (Score: 100.0)
+2026-05-15 02:40:55,909 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:40:55,909 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 02:40:56,205 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 02:40:58,209 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 02:40:58,780 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 02:40:59,042 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 02:40:59,544 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 02:40:59,945 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:40:59,945 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 02:40:59,988 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 02:41:00,087 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 02:41:00,194 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 02:41:00,379 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 02:41:00,651 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 02:41:01,052 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:41:01,052 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 02:41:01,115 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 02:41:01,417 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 02:41:01,661 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 02:41:01,785 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 02:41:01,844 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 02:41:02,245 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:41:02,245 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 02:41:02,339 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 02:41:02,478 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 02:41:02,808 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 02:41:02,914 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 02:41:03,114 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 02:41:03,515 [INFO] Ação confirmada: GARAGEM -> OFF (Score: 100.0)
+2026-05-15 02:41:03,515 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:41:03,515 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 02:41:04,412 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 02:41:04,813 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:41:04,813 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 02:41:05,067 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 02:41:05,468 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:41:05,468 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 02:41:05,924 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 02:41:06,326 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:41:06,326 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 02:41:06,984 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 02:41:07,385 [INFO] Voz M.E.S.A.: Luz do quarto Robert ligada. Luz da escada desligada. Luz do corredor desligada. Luz da varanda desligada. Luz da garagem desligada.
+2026-05-15 02:41:20,151 [INFO] Aguardando novos comandos...
+2026-05-15 02:41:40,226 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:41:40,227 [INFO] Sistema encerrado.
+2026-05-15 02:43:21,004 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:43:21,004 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:43:21,004 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:43:22,812 [INFO] Carregando modelo Whisper...
+2026-05-15 02:43:23,778 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:43:25,471 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:43:31,966 [INFO] Processing audio with duration 00:03.328
+2026-05-15 02:43:35,971 [INFO] Usuário: desligue a luz do quarto hobbit
+2026-05-15 02:43:43,400 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 02:43:43,400 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 02:43:43,400 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:43:43,851 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:43:44,253 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 02:43:44,253 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:43:44,663 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:43:45,064 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 02:43:45,064 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:43:45,219 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:43:45,620 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 02:43:45,620 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 02:43:46,040 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 02:43:46,441 [INFO] Voz M.E.S.A.: Luz do quarto desligada.
+2026-05-15 02:43:49,315 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 02:43:49,316 [INFO] Sistema encerrado.
