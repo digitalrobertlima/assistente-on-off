@@ -560,3 +560,457 @@ AttributeError: 'str' object has no attribute 'setframerate'
 2026-05-15 02:43:46,441 [INFO] Voz M.E.S.A.: Luz do quarto desligada.
 2026-05-15 02:43:49,315 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
 2026-05-15 02:43:49,316 [INFO] Sistema encerrado.
+2026-05-15 02:59:12,717 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 02:59:12,718 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 02:59:12,718 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 02:59:15,042 [INFO] Carregando modelo Whisper...
+2026-05-15 02:59:16,052 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 02:59:18,141 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 02:59:24,026 [INFO] [ Capturando áudio... ]
+2026-05-15 02:59:37,655 [INFO] [ Processando fala... ]
+2026-05-15 02:59:37,655 [INFO] Processing audio with duration 00:13.696
+2026-05-15 02:59:42,173 [INFO] Conversa ignorada (sem gatilho): Luna minha filha, para de lamber coitada. Você vai morrer lamber aí? Deus é mais.  Eu morri nesse cão, não se ia. Para com isso.  Para de lamber, por que?
+2026-05-15 02:59:42,173 [INFO] Aguardando novos comandos...
+2026-05-15 02:59:47,835 [INFO] [ Capturando áudio... ]
+2026-05-15 02:59:53,276 [INFO] [ Processando fala... ]
+2026-05-15 02:59:53,276 [INFO] Processing audio with duration 00:05.504
+2026-05-15 02:59:57,047 [INFO] Conversa ignorada (sem gatilho): por favor ligue a luz do quarto e desligue o ventilador Robert
+2026-05-15 02:59:57,048 [INFO] Aguardando novos comandos...
+2026-05-15 03:00:04,819 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:00:04,820 [INFO] Sistema encerrado.
+2026-05-15 03:03:15,043 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:03:15,043 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:03:15,043 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:03:16,906 [INFO] Carregando modelo Whisper...
+2026-05-15 03:03:17,807 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:03:19,648 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:03:24,355 [INFO] [ Capturando áudio... ]
+2026-05-15 03:03:27,115 [INFO] [ Processando fala... ]
+2026-05-15 03:03:27,116 [INFO] Processing audio with duration 00:02.816
+2026-05-15 03:03:36,158 [INFO] Conversa ignorada (sem gatilho): mas eu acho que eu vou comer o macarrão
+2026-05-15 03:03:36,158 [INFO] Aguardando novos comandos...
+2026-05-15 03:03:52,964 [INFO] [ Capturando áudio... ]
+2026-05-15 03:03:56,875 [INFO] [ Processando fala... ]
+2026-05-15 03:03:56,875 [INFO] Processing audio with duration 00:03.968
+2026-05-15 03:04:00,717 [INFO] Usuário: tema por favor liga a luz do quarto, roubete [Gatilho Detectado]
+2026-05-15 03:04:07,931 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 03:04:07,931 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:04:07,931 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:04:08,159 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:04:08,560 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:04:08,560 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:04:08,725 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:04:09,126 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:04:09,126 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:04:09,516 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:04:09,917 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:04:09,917 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:04:10,225 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:04:10,626 [INFO] Voz M.E.S.A.: Luz do quarto ligada.
+2026-05-15 03:04:13,099 [INFO] Aguardando novos comandos...
+2026-05-15 03:04:38,244 [INFO] [ Capturando áudio... ]
+2026-05-15 03:04:42,465 [INFO] [ Processando fala... ]
+2026-05-15 03:04:42,465 [INFO] Processing audio with duration 00:04.288
+2026-05-15 03:04:46,081 [INFO] Usuário: O sistema desliga todos os dispositivos da casa. [Gatilho Detectado]
+2026-05-15 03:05:27,060 [WARNING] A IA gerou um JSON inválido.
+2026-05-15 03:05:27,061 [INFO] Gatilho detectado, mas a IA não encontrou comando válido.
+2026-05-15 03:05:27,061 [INFO] Aguardando novos comandos...
+2026-05-15 03:05:57,511 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:05:57,512 [INFO] Sistema encerrado.
+2026-05-15 03:07:41,585 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:07:41,585 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:07:41,586 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:07:48,139 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:07:48,139 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:07:48,139 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:07:49,901 [INFO] Carregando modelo Whisper...
+2026-05-15 03:07:50,933 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:07:52,727 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:07:56,025 [INFO] [ Capturando áudio... ]
+2026-05-15 03:07:58,965 [INFO] [ Processando fala... ]
+2026-05-15 03:07:58,966 [INFO] Processing audio with duration 00:03.008
+2026-05-15 03:08:02,884 [INFO] Usuário: Desligue a luz do quarto. [Gatilho Detectado]
+2026-05-15 03:08:31,683 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 03:08:31,683 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:08:31,684 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:08:32,065 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:08:32,466 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:08:32,466 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:08:32,757 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:08:33,158 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:08:33,158 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:08:33,328 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:08:33,729 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:08:33,729 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:08:33,814 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:08:34,215 [INFO] Voz M.E.S.A.: Luz do quarto desligada.
+2026-05-15 03:08:36,953 [INFO] Aguardando novos comandos...
+2026-05-15 03:08:37,655 [INFO] [ Capturando áudio... ]
+2026-05-15 03:08:41,935 [INFO] [ Processando fala... ]
+2026-05-15 03:08:41,935 [INFO] Processing audio with duration 00:04.352
+2026-05-15 03:08:45,646 [INFO] Usuário: Desligue todos os dispositivos da casa [Gatilho Detectado]
+2026-05-15 03:08:47,188 [INFO] Aguardando novos comandos...
+2026-05-15 03:09:11,281 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:09:11,282 [INFO] Sistema encerrado.
+2026-05-15 03:11:55,498 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:11:55,498 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:11:55,499 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:11:57,590 [INFO] Carregando modelo Whisper...
+2026-05-15 03:11:58,603 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:12:00,492 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:12:03,212 [INFO] [ Capturando áudio... ]
+2026-05-15 03:12:06,152 [INFO] [ Processando fala... ]
+2026-05-15 03:12:06,152 [INFO] Processing audio with duration 00:03.008
+2026-05-15 03:12:09,744 [INFO] Usuário: Mesa, desligue tudo. [Gatilho Detectado]
+2026-05-15 03:12:12,544 [WARNING] A IA gerou um JSON inválido.
+2026-05-15 03:12:12,544 [INFO] Gatilho detectado, mas a IA não encontrou comando válido.
+2026-05-15 03:12:12,545 [INFO] Aguardando novos comandos...
+2026-05-15 03:12:30,991 [INFO] [ Capturando áudio... ]
+2026-05-15 03:12:35,592 [INFO] [ Processando fala... ]
+2026-05-15 03:12:35,592 [INFO] Processing audio with duration 00:04.672
+2026-05-15 03:12:39,334 [INFO] Usuário: por favor desligue todos os dispositivos. [Gatilho Detectado]
+2026-05-15 03:12:59,136 [INFO] Ação confirmada: VENTILADOR -> OFF (Score: 100.0)
+2026-05-15 03:12:59,137 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:12:59,137 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 03:12:59,440 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:12:59,841 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:12:59,841 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 03:13:00,168 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:13:00,570 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:00,570 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 03:13:00,908 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:13:01,308 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:01,308 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [OFF]
+2026-05-15 03:13:01,570 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:13:01,972 [INFO] Ação confirmada: QUARTO ROBERT -> OFF (Score: 100.0)
+2026-05-15 03:13:01,972 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:01,972 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:13:02,084 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:13:02,485 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:02,485 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:13:02,738 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:13:03,139 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:03,139 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:13:03,394 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:13:03,796 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:03,796 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [OFF]
+2026-05-15 03:13:04,140 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:13:04,542 [INFO] Ação confirmada: QUARTO JULIANA -> OFF (Score: 100.0)
+2026-05-15 03:13:04,542 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:04,542 [INFO] Executando Hardware -> Alvo: [QUARTO JULIANA] | Ação: [OFF]
+2026-05-15 03:13:06,558 [INFO]  QUARTO JULIANA -> DESLIGADO
+2026-05-15 03:13:06,959 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:06,959 [INFO] Executando Hardware -> Alvo: [QUARTO JULIANA] | Ação: [OFF]
+2026-05-15 03:13:08,255 [INFO]  QUARTO JULIANA -> DESLIGADO
+2026-05-15 03:13:08,657 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:08,657 [INFO] Executando Hardware -> Alvo: [QUARTO JULIANA] | Ação: [OFF]
+2026-05-15 03:13:08,765 [INFO]  QUARTO JULIANA -> DESLIGADO
+2026-05-15 03:13:09,166 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:09,166 [INFO] Executando Hardware -> Alvo: [QUARTO JULIANA] | Ação: [OFF]
+2026-05-15 03:13:09,282 [INFO]  QUARTO JULIANA -> DESLIGADO
+2026-05-15 03:13:09,683 [INFO] Ação confirmada: CORREDOR -> OFF (Score: 100.0)
+2026-05-15 03:13:09,683 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:09,683 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 03:13:10,052 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:13:10,453 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:10,453 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 03:13:10,537 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:13:10,938 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:10,938 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 03:13:10,989 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:13:11,391 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:11,391 [INFO] Executando Hardware -> Alvo: [CORREDOR] | Ação: [OFF]
+2026-05-15 03:13:11,548 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:13:11,948 [INFO] Ação confirmada: ESCADA -> OFF (Score: 100.0)
+2026-05-15 03:13:11,948 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:11,949 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 03:13:13,312 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:13:13,714 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:13,714 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 03:13:13,841 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:13:14,242 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:14,242 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 03:13:14,365 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:13:14,766 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:14,766 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [OFF]
+2026-05-15 03:13:15,188 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:13:15,589 [INFO] Ação confirmada: GARAGEM -> OFF (Score: 100.0)
+2026-05-15 03:13:15,589 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:15,589 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 03:13:16,559 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:13:16,960 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:16,960 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 03:13:17,615 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:13:18,015 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:18,015 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 03:13:18,443 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:13:18,844 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:18,844 [INFO] Executando Hardware -> Alvo: [GARAGEM] | Ação: [OFF]
+2026-05-15 03:13:19,352 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:13:19,754 [INFO] Ação confirmada: VARANDA -> OFF (Score: 100.0)
+2026-05-15 03:13:19,754 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:13:19,754 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 03:13:19,971 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:13:21,686 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:13:22,229 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:13:22,416 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:13:22,636 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:13:23,037 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:13:23,037 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 03:13:23,154 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:13:23,450 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:13:23,497 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:13:23,542 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:13:23,630 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:13:24,031 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:13:24,031 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 03:13:24,068 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:13:24,275 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:13:24,371 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:13:24,441 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:13:24,710 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:13:25,111 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:13:25,111 [INFO] Executando Hardware -> Alvo: [VARANDA] | Ação: [OFF]
+2026-05-15 03:13:25,201 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:13:25,514 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:13:26,015 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:13:26,080 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:13:26,344 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:13:26,745 [INFO] Aguardando novos comandos...
+2026-05-15 03:13:37,291 [INFO] [ Capturando áudio... ]
+2026-05-15 03:13:38,892 [INFO] [ Processando fala... ]
+2026-05-15 03:13:38,892 [INFO] Processing audio with duration 00:01.664
+2026-05-15 03:13:42,560 [INFO] Aguardando novos comandos...
+2026-05-15 03:13:57,392 [INFO] [ Capturando áudio... ]
+2026-05-15 03:14:01,291 [INFO] [ Processando fala... ]
+2026-05-15 03:14:01,292 [INFO] Processing audio with duration 00:03.968
+2026-05-15 03:14:05,219 [INFO] Usuário: mesa, ligue todos os dispositivos da casa. [Gatilho Detectado]
+2026-05-15 03:14:07,136 [INFO] Gatilho detectado, mas a IA não encontrou comando válido.
+2026-05-15 03:14:07,137 [INFO] Aguardando novos comandos...
+2026-05-15 03:15:07,425 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:15:07,426 [INFO] Sistema encerrado.
+2026-05-15 03:18:16,131 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:18:16,132 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:18:16,132 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:18:18,296 [INFO] Carregando modelo Whisper...
+2026-05-15 03:18:19,286 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:18:21,185 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:18:24,483 [INFO] [ Capturando áudio... ]
+2026-05-15 03:18:28,573 [INFO] [ Processando fala... ]
+2026-05-15 03:18:28,573 [INFO] Processing audio with duration 00:04.160
+2026-05-15 03:18:32,810 [INFO] Usuário: A assistente liga todos os dispositivos da casa. [Gatilho Detectado]
+2026-05-15 03:19:00,377 [WARNING] Dispositivo 'TODOS' desconhecido na lista. Ignorando.
+2026-05-15 03:19:00,377 [INFO] Voz M.E.S.A.: ok
+2026-05-15 03:19:01,899 [INFO] Aguardando novos comandos...
+2026-05-15 03:19:50,429 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:19:50,431 [INFO] Sistema encerrado.
+2026-05-15 03:20:46,827 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:20:46,828 [INFO] HardwareManager inicializado com 12 dispositivos.
+2026-05-15 03:20:46,828 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:20:48,751 [INFO] Carregando modelo Whisper...
+2026-05-15 03:20:49,745 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:20:51,567 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:20:58,892 [INFO] [ Capturando áudio... ]
+2026-05-15 03:21:03,692 [INFO] [ Processando fala... ]
+2026-05-15 03:21:03,693 [INFO] Processing audio with duration 00:04.864
+2026-05-15 03:21:07,411 [INFO] Usuário: tema por favor ligue todos os dispositivos da casa [Gatilho Detectado]
+2026-05-15 03:21:13,142 [INFO] Ação GLOBAL confirmada: TODOS -> ON
+2026-05-15 03:21:13,143 [INFO] Disparando sinal físico global (1/4)...
+2026-05-15 03:21:13,143 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [ON]
+2026-05-15 03:21:13,406 [INFO]  GARAGEM -> LIGADO
+2026-05-15 03:21:13,702 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 03:21:13,784 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 03:21:13,896 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 03:21:14,358 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 03:21:14,513 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 03:21:14,815 [INFO]  LAVANDERIA -> LIGADO
+2026-05-15 03:21:15,022 [INFO]  CORREDOR -> LIGADO
+2026-05-15 03:21:17,037 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:21:17,196 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:21:17,334 [INFO]  off-QUARTO JULIANA -> LIGADO
+2026-05-15 03:21:17,732 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:21:18,133 [INFO] Disparando sinal físico global (2/4)...
+2026-05-15 03:21:18,133 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [ON]
+2026-05-15 03:21:18,662 [INFO]  GARAGEM -> LIGADO
+2026-05-15 03:21:18,907 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 03:21:19,302 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 03:21:19,435 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 03:21:19,572 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 03:21:19,788 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 03:21:21,790 [INFO]  LAVANDERIA -> LIGADO
+2026-05-15 03:21:21,870 [INFO]  CORREDOR -> LIGADO
+2026-05-15 03:21:23,878 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:21:23,946 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:21:24,087 [INFO]  off-QUARTO JULIANA -> LIGADO
+2026-05-15 03:21:24,205 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:21:24,606 [INFO] Disparando sinal físico global (3/4)...
+2026-05-15 03:21:24,606 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [ON]
+2026-05-15 03:21:24,674 [INFO]  GARAGEM -> LIGADO
+2026-05-15 03:21:24,739 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 03:21:26,746 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 03:21:27,814 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 03:21:27,991 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 03:21:28,054 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 03:21:30,066 [INFO]  LAVANDERIA -> LIGADO
+2026-05-15 03:21:32,079 [INFO]  CORREDOR -> LIGADO
+2026-05-15 03:21:32,929 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:21:33,367 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:21:33,527 [INFO]  off-QUARTO JULIANA -> LIGADO
+2026-05-15 03:21:33,804 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:21:34,205 [INFO] Disparando sinal físico global (4/4)...
+2026-05-15 03:21:34,205 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [ON]
+2026-05-15 03:21:34,876 [INFO]  GARAGEM -> LIGADO
+2026-05-15 03:21:34,984 [INFO]  VARANDA 1 -> LIGADO
+2026-05-15 03:21:36,986 [INFO]  VARANDA 2 -> LIGADO
+2026-05-15 03:21:37,051 [INFO]  VARANDA 3 -> LIGADO
+2026-05-15 03:21:37,092 [INFO]  VARANDA 4 -> LIGADO
+2026-05-15 03:21:37,339 [INFO]  VARANDA 5 RUA -> LIGADO
+2026-05-15 03:21:39,355 [INFO]  LAVANDERIA -> LIGADO
+2026-05-15 03:21:41,365 [INFO]  CORREDOR -> LIGADO
+2026-05-15 03:21:41,636 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:21:41,939 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:21:42,073 [INFO]  off-QUARTO JULIANA -> LIGADO
+2026-05-15 03:21:42,241 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:21:42,642 [INFO] Voz M.E.S.A.: ok
+2026-05-15 03:21:44,114 [INFO] Aguardando novos comandos...
+2026-05-15 03:23:06,622 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:23:06,623 [INFO] Sistema encerrado.
+2026-05-15 03:23:19,804 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:23:19,804 [INFO] HardwareManager inicializado com 11 dispositivos.
+2026-05-15 03:23:19,804 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:23:21,548 [INFO] Carregando modelo Whisper...
+2026-05-15 03:23:22,521 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:23:24,200 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:23:46,247 [INFO] [ Capturando áudio... ]
+2026-05-15 03:23:51,236 [INFO] [ Processando fala... ]
+2026-05-15 03:23:51,237 [INFO] Processing audio with duration 00:05.056
+2026-05-15 03:23:54,909 [INFO] Usuário: O sistema por favor desligue todas as luzes da casa. [Gatilho Detectado]
+2026-05-15 03:23:57,498 [WARNING] A IA gerou um JSON inválido.
+2026-05-15 03:23:57,498 [INFO] Gatilho detectado, mas a IA não encontrou comando válido.
+2026-05-15 03:23:57,498 [INFO] Aguardando novos comandos...
+2026-05-15 03:24:24,257 [INFO] [ Capturando áudio... ]
+2026-05-15 03:24:30,536 [INFO] [ Processando fala... ]
+2026-05-15 03:24:30,537 [INFO] Processing audio with duration 00:06.336
+2026-05-15 03:24:35,411 [INFO] Usuário: e a jizz ligue todos os dispositivos da casa [Gatilho Detectado]
+2026-05-15 03:24:38,615 [WARNING] A IA gerou um JSON inválido.
+2026-05-15 03:24:38,616 [INFO] Gatilho detectado, mas a IA não encontrou comando válido.
+2026-05-15 03:24:38,616 [INFO] Aguardando novos comandos...
+2026-05-15 03:24:48,226 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:24:48,226 [INFO] Sistema encerrado.
+2026-05-15 03:26:08,490 [INFO] Inicializando M.E.S.A. v6.4...
+2026-05-15 03:26:08,490 [INFO] HardwareManager inicializado com 11 dispositivos.
+2026-05-15 03:26:08,490 [INFO] Carregando motor de voz Piper em: C:\Users\ofcro\OneDrive\Desktop\projetos_void\SANDBOX-AGENT\home_assis\assistente-on-off\models\piper\pt_BR-cadu-medium.onnx
+2026-05-15 03:26:10,586 [INFO] Carregando modelo Whisper...
+2026-05-15 03:26:11,702 [INFO] HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main "HTTP/1.1 200 OK"
+2026-05-15 03:26:13,704 [INFO] Sistema M.E.S.A. online e escutando!
+2026-05-15 03:26:15,212 [INFO] [ Capturando áudio... ]
+2026-05-15 03:26:18,992 [INFO] [ Processando fala... ]
+2026-05-15 03:26:18,993 [INFO] Processing audio with duration 00:03.840
+2026-05-15 03:26:22,743 [INFO] Usuário: Desligue tudo na casa. [Gatilho Detectado]
+2026-05-15 03:27:02,168 [INFO] Ação GLOBAL confirmada: TODOS -> OFF
+2026-05-15 03:27:02,168 [INFO] Disparando sinal físico global (1/4)...
+2026-05-15 03:27:02,169 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [OFF]
+2026-05-15 03:27:02,776 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:27:02,864 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:27:03,177 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:27:03,540 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:27:03,808 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:27:03,936 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:27:05,947 [INFO]  LAVANDERIA -> DESLIGADO
+2026-05-15 03:27:07,889 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:27:09,044 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:27:09,142 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:27:09,270 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:27:09,672 [INFO] Disparando sinal físico global (2/4)...
+2026-05-15 03:27:09,672 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [OFF]
+2026-05-15 03:27:09,993 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:27:10,030 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:27:10,231 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:27:10,360 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:27:10,420 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:27:10,508 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:27:12,515 [INFO]  LAVANDERIA -> DESLIGADO
+2026-05-15 03:27:12,596 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:27:13,096 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:27:13,630 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:27:14,425 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:27:14,827 [INFO] Disparando sinal físico global (3/4)...
+2026-05-15 03:27:14,827 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [OFF]
+2026-05-15 03:27:15,369 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:27:15,483 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:27:16,581 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:27:16,791 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:27:16,889 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:27:16,965 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:27:17,076 [INFO]  LAVANDERIA -> DESLIGADO
+2026-05-15 03:27:17,397 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:27:17,607 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:27:17,926 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:27:18,369 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:27:18,770 [INFO] Disparando sinal físico global (4/4)...
+2026-05-15 03:27:18,770 [INFO] Executando Hardware -> Alvo: [SISTEMA COMPLsunsetO (TODOS)] | Ação: [OFF]
+2026-05-15 03:27:19,386 [INFO]  GARAGEM -> DESLIGADO
+2026-05-15 03:27:20,180 [INFO]  VARANDA 1 -> DESLIGADO
+2026-05-15 03:27:20,306 [INFO]  VARANDA 2 -> DESLIGADO
+2026-05-15 03:27:20,788 [INFO]  VARANDA 3 -> DESLIGADO
+2026-05-15 03:27:20,980 [INFO]  VARANDA 4 -> DESLIGADO
+2026-05-15 03:27:22,296 [INFO]  VARANDA 5 RUA -> DESLIGADO
+2026-05-15 03:27:22,559 [INFO]  LAVANDERIA -> DESLIGADO
+2026-05-15 03:27:22,854 [INFO]  CORREDOR -> DESLIGADO
+2026-05-15 03:27:22,947 [INFO]  ESCADA -> DESLIGADO
+2026-05-15 03:27:23,389 [INFO]  QUARTO ROBERT -> DESLIGADO
+2026-05-15 03:27:23,898 [INFO]  VENTILADOR -> DESLIGADO
+2026-05-15 03:27:24,298 [INFO] Voz M.E.S.A.: Tudo desligado.
+2026-05-15 03:27:26,422 [INFO] Aguardando novos comandos...
+2026-05-15 03:27:27,951 [INFO] [ Capturando áudio... ]
+2026-05-15 03:27:35,371 [INFO] [ Processando fala... ]
+2026-05-15 03:27:35,371 [INFO] Processing audio with duration 00:07.488
+2026-05-15 03:27:39,489 [INFO] Usuário: O tema por favor, liga a lavanderia, o ventilador do quarto Robert e a escada. [Gatilho Detectado]
+2026-05-15 03:27:57,252 [INFO] Ação confirmada: QUARTO ROBERT -> ON (Score: 100.0)
+2026-05-15 03:27:57,253 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:27:57,253 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:27:57,559 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:27:57,962 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:27:57,962 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:27:58,426 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:27:58,827 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:27:58,827 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:27:59,187 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:27:59,588 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:27:59,588 [INFO] Executando Hardware -> Alvo: [QUARTO ROBERT] | Ação: [ON]
+2026-05-15 03:27:59,927 [INFO]  QUARTO ROBERT -> LIGADO
+2026-05-15 03:28:00,328 [INFO] Ação confirmada: VENTILADOR -> ON (Score: 100.0)
+2026-05-15 03:28:00,328 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:28:00,328 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 03:28:00,501 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:28:00,902 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:28:00,902 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 03:28:01,144 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:28:01,545 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:28:01,545 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 03:28:01,734 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:28:02,135 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:28:02,135 [INFO] Executando Hardware -> Alvo: [VENTILADOR] | Ação: [ON]
+2026-05-15 03:28:02,626 [INFO]  VENTILADOR -> LIGADO
+2026-05-15 03:28:03,028 [INFO] Ação confirmada: ESCADA -> ON (Score: 100.0)
+2026-05-15 03:28:03,028 [INFO] Disparando sinal físico (1/4)...
+2026-05-15 03:28:03,028 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [ON]
+2026-05-15 03:28:03,176 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:28:03,577 [INFO] Disparando sinal físico (2/4)...
+2026-05-15 03:28:03,577 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [ON]
+2026-05-15 03:28:03,898 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:28:04,299 [INFO] Disparando sinal físico (3/4)...
+2026-05-15 03:28:04,299 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [ON]
+2026-05-15 03:28:04,638 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:28:05,039 [INFO] Disparando sinal físico (4/4)...
+2026-05-15 03:28:05,039 [INFO] Executando Hardware -> Alvo: [ESCADA] | Ação: [ON]
+2026-05-15 03:28:05,221 [INFO]  ESCADA -> LIGADO
+2026-05-15 03:28:05,622 [INFO] Voz M.E.S.A.: Ventilador de quarto Robert ligado. Ventilador ligado. Escada ligada.
+2026-05-15 03:28:13,040 [INFO] Aguardando novos comandos...
+2026-05-15 03:28:52,458 [INFO] [ Capturando áudio... ]
+2026-05-15 03:28:57,708 [INFO] [ Processando fala... ]
+2026-05-15 03:28:57,708 [INFO] Processing audio with duration 00:05.312
+2026-05-15 03:29:17,606 [INFO] Conversa ignorada (sem gatilho): e isso não, não, não, você pode me responder  Guarinha, você pega o besado
+2026-05-15 03:29:17,606 [INFO] Aguardando novos comandos...
+2026-05-15 03:29:23,017 [INFO] Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...
+2026-05-15 03:29:23,017 [INFO] Sistema encerrado.

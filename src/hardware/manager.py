@@ -39,7 +39,11 @@ class HardwareManager:
         alvo_norm = alvo_digitado.lower().strip()
         alvos_finais = []
 
-        if not alvo_norm:
+        # --- INTELIGÊNCIA de COMANDO GLOBAL ---
+        if alvo_norm == "todos":
+            alvos_finais = self.devices_config
+            nome_exibicao = "SISTEMA COMPLsunsetO (TODOS)"
+        elif not alvo_norm:
             alvos_finais = self.devices_config
             nome_exibicao = "TODOS OS DISPOSITIVOS"
         else:

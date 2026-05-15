@@ -42,15 +42,20 @@ def enviar_para_cerebro(transcricao: str) -> list:
     lista_dispositivos = ", ".join(config.DISPOSITIVOS_CONHECIDOS)
     
     system_prompt = (
-        "Você é o sistema M.E.S.A., um assistente residencial de IA. "
-        "O usuário pedirá para ligar/desligar dispositivos. Retorne uma LISTA de objetos JSON puros.\n"
-        f"DISPOSITIVOS DISPONÍVEIS: {lista_dispositivos}.\n"
-        "REGRAS IMPORTANTES:\n"
-        "- O campo 'alvo' DEVE ser EXATAMENTE um dos dispositivos da lista acima. Adapte o que o usuário pedir para a lista.\n"
-        "- Se o usuário falar 'luz do quarto hobbit', entenda como 'quarto robert'.\n"
-        "- Se o usuário pedir para ligar 2 coisas, retorne 2 objetos na lista.\n"
-        "- Se for apenas conversa, retorne []\n"
-        "Exemplo: [{\"alvo\": \"quarto robert\", \"acao\": \"off\", \"resposta\": \"Luz do quarto desligada.\"}, {\"alvo\": \"ventilador\", \"acao\": \"on\", \"resposta\": \"Ventilador ligado.\"}]\n\n"
+        "Você é o motor de decisão JSON do sistema M.E.S.A. Sua única função é converter fala em JSON.\n"
+        "Retorne APENAS a lista JSON, sem explicações, sem avisos e SEM mensagens de erro.\n"
+        f"DISPOSITIVOS: {lista_dispositivos}, TODOS.\n\n"
+        "GUIA de RESPOSTAS:\n"
+        "1. Pedido Global (Tudo/Casa Toda/Todos) -> [{\"alvo\": \"TODOS\", \"acao\": \"on/off\", \"resposta\": \"Tudo pronto!\"}]\n"
+        "2. Pedido Individual -> [{\"alvo\": \"nome_exato\", \"acao\": \"on/off\", \"resposta\": \"Fazendo...\"}]\n"
+        "3. Conversa irrelevante -> []\n\n"
+        "ERROS PROIBIDOS:\n"
+        "- NUNCA retorne frases como 'ERROR: INVALID_TARGET' ou 'Não encontrei'.\n"
+        "- Se não souber a resposta, retorne apenas [].\n\n"
+        "Exemplos:\n"
+        "Usuário: 'Desliga tudo' -> [{\"alvo\": \"TODOS\", \"acao\": \"off\", \"resposta\": \"Tudo desligado.\"}]\n"
+        "Usuário: 'Liga o ventilador' -> [{\"alvo\": \"ventilador\", \"acao\": \"on\", \"resposta\": \"Ventilador ligado.\"}]\n"
+        "Usuário: 'Oi tudo bem?' -> []\n\n"
     )
     
     prompt_completo = f"{system_prompt}Usuário: {transcricao}\nAssistente: ["
@@ -58,9 +63,9 @@ def enviar_para_cerebro(transcricao: str) -> list:
     payload = {
         "prompt": prompt_completo,
         "max_context_length": 2048,
-        "max_length": 200,
+        "max_length": 500,
         "temperature": 0.1,
-        "stop_sequence": ["]"]
+        "stop_sequence": ["\n\n"] # Alterado para não cortar a lista JSON prematuramente
     }
 
     try:
@@ -87,17 +92,30 @@ def parse_json(texto_bruto: str) -> list:
         return []
 
 def executar_hardware(hw_manager, alvo: str, acao: str):
+    alvo_norm = alvo.lower().strip()
+    
+    # --- BYPASS DE VALIDAÇÃO PARA COMANDO GLOBAL ---
+    if alvo_norm == "todos":
+        logger.info(f"Ação GLOBAL confirmada: TODOS -> {acao.upper()}")
+        for tentativa in range(config.HARDWARE_RETRIES):
+            logger.info(f"Disparando sinal físico global ({tentativa + 1}/{config.HARDWARE_RETRIES})...")
+            try:
+                hw_manager.executar_acao("todos", acao)
+                time.sleep(config.HARDWARE_RETRY_DELAY) 
+            except Exception as e:
+                logger.error(f"Erro no disparo global {tentativa + 1}: {e}")
+        return
+
+    # Fluxo normal para dispositivos individuais
     melhor_match = process.extractOne(alvo, config.DISPOSITIVOS_CONHECIDOS)
     
     if melhor_match and melhor_match[1] >= config.FUZZY_THRESHOLD:
         dispositivo_validado = melhor_match[0]
         logger.info(f"Ação confirmada: {dispositivo_validado.upper()} -> {acao.upper()} (Score: {melhor_match[1]:.1f})")
         
-        # --- REDUNDÂNCIA IMPLEMENTADA AQUI ---
         for tentativa in range(config.HARDWARE_RETRIES):
             logger.info(f"Disparando sinal físico ({tentativa + 1}/{config.HARDWARE_RETRIES})...")
             try:
-                # Chamada direta via objeto em memória (Performance Máxima)
                 hw_manager.executar_acao(dispositivo_validado, acao)
                 time.sleep(config.HARDWARE_RETRY_DELAY) 
             except Exception as e:
@@ -170,7 +188,7 @@ def iniciar_sistema():
 
                 if is_falando:
                     if not gravando:
-                        print("\n[ Capturando áudio... ]")
+                        logger.info("[ Capturando áudio... ]")
                         gravando = True
                     buffer_audio.append(bloco)
                     silencio_start_time = None
@@ -181,7 +199,7 @@ def iniciar_sistema():
                     
                     if (time.time() - silencio_start_time) > config.SILENCE_DURATION_SEC:
                         gravando = False
-                        print("[ Processando fala... ]")
+                        logger.info("[ Processando fala... ]")
                         
                         audio_processado = np.concatenate(buffer_audio).flatten()
                         buffer_audio.clear()
@@ -191,39 +209,43 @@ def iniciar_sistema():
                         texto_transcrito = " ".join([segmento.text for segmento in segmentos]).strip()
                         
                         if texto_transcrito:
-                            logger.info(f"Usuário: {texto_transcrito}")
-                            comandos_lista = enviar_para_cerebro(texto_transcrito)
+                            # Usamos radicais de palavras para capturar variações como "Ligue", "Ligar", "Desliga", "Apague"
+                            WAKE_WORDS = ["mesa", "sistema", "assistente", "lig", "deslig", "acend", "apag"]
+                            texto_lower = texto_transcrito.lower()
                             
-                            if comandos_lista:
-                                texto_falado = ""
-                                for comando in comandos_lista:
-                                    alvo = comando.get("alvo")
-                                    acao = comando.get("acao")
-                                    resposta = comando.get("resposta", "")
-                                    
-                                    if alvo and acao:
-                                        executar_hardware(hw_manager, alvo, acao)
-                                    if resposta:
-                                        texto_falado += resposta + " "
+                            if any(word in texto_lower for word in WAKE_WORDS):
+                                logger.info(f"Usuário: {texto_transcrito} [Gatilho Detectado]")
+                                comandos_lista = enviar_para_cerebro(texto_transcrito)
                                 
-                                if texto_falado.strip():
-                                    falar(texto_falado.strip(), voz_piper)
+                                if comandos_lista:
+                                    texto_falado = ""
+                                    for comando in comandos_lista:
+                                        alvo = comando.get("alvo")
+                                        acao = comando.get("acao")
+                                        resposta = comando.get("resposta", "")
+                                        if alvo and acao:
+                                            executar_hardware(hw_manager, alvo, acao)
+                                        if resposta:
+                                            texto_falado += resposta + " "
+                                    
+                                    if texto_falado.strip():
+                                        falar(texto_falado.strip(), voz_piper)
+                                else:
+                                    logger.info("Gatilho detectado, mas a IA não encontrou comando válido.")
                             else:
-                                logger.info("Nenhum comando reconhecido no contexto.")
+                                logger.info(f"Conversa ignorada (sem gatilho): {texto_transcrito}")
                         
                         logger.info("Aguardando novos comandos...")
-                        with audio_queue.mutex:
-                            audio_queue.queue.clear()
+                        # Nota: audio_queue não possui atributo mutex, removido para evitar novos erros
+                        while not audio_queue.empty():
+                            try: audio_queue.get_nowait()
+                            except: pass
                         
                 time.sleep(0.001)
 
     except KeyboardInterrupt:
         logger.info("Sinal de interrupção recebido. Desligando M.E.S.A. com segurança...")
     finally:
-        #if os.path.exists(config.TEMP_AUDIO_FILE):
-            #try: os.remove(config.TEMP_AUDIO_FILE)
-            #except Exception as e:
-                #logger.error(f"Erro ao remover arquivo temporário: {e}")
         logger.info("Sistema encerrado.")
 
 if __name__ == "__main__":
