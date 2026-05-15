@@ -46,16 +46,15 @@ def enviar_para_cerebro(transcricao: str) -> list:
         "Retorne APENAS a lista JSON, sem explicações, sem avisos e SEM mensagens de erro.\n"
         f"DISPOSITIVOS: {lista_dispositivos}, TODOS.\n\n"
         "GUIA de RESPOSTAS:\n"
-        "1. Pedido Global (Tudo/Casa Toda/Todos) -> [{\"alvo\": \"TODOS\", \"acao\": \"on/off\", \"resposta\": \"Tudo pronto!\"}]\n"
-        "2. Pedido Individual -> [{\"alvo\": \"nome_exato\", \"acao\": \"on/off\", \"resposta\": \"Fazendo...\"}]\n"
-        "3. Conversa irrelevante -> []\n\n"
+        "1. Pedido Global Total (Tudo/Casa Toda) -> [{\"alvo\": \"TODOS\", \"acao\": \"on/off\", \"resposta\": \"Ok!\"}]\n"
+        "2. Pedido Global com Exceção (Tudo MENOS X) -> Você DEVE listar TODOS os dispositivos da lista, EXCETO o dispositivo X. Cada um como um objeto JSON no array.\n"
+        "3. Pedido Individual -> [{\"alvo\": \"nome_exato\", \"acao\": \"on/off\", \"resposta\": \"Ok!\"}]\n"
+        "4. Conversa irrelevante -> []\n\n"
         "ERROS PROIBIDOS:\n"
-        "- NUNCA retorne frases como 'ERROR: INVALID_TARGET' ou 'Não encontrei'.\n"
+        "- NUNCA retorne frases como 'ERROR' ou 'INVALID'.\n"
         "- Se não souber a resposta, retorne apenas [].\n\n"
-        "Exemplos:\n"
-        "Usuário: 'Desliga tudo' -> [{\"alvo\": \"TODOS\", \"acao\": \"off\", \"resposta\": \"Tudo desligado.\"}]\n"
-        "Usuário: 'Liga o ventilador' -> [{\"alvo\": \"ventilador\", \"acao\": \"on\", \"resposta\": \"Ventilador ligado.\"}]\n"
-        "Usuário: 'Oi tudo bem?' -> []\n\n"
+        "Exemplo de Exceção:\n"
+        "Usuário: 'Desliga tudo menos o ventilador' -> [{\"alvo\": \"quarto robert\", \"acao\": \"off\", \"resposta\": \"...\"}, {\"alvo\": \"corredor\", \"acao\": \"off\", \"resposta\": \"...\"}] (continuar para todos exceto ventilador)\n\n"
     )
     
     prompt_completo = f"{system_prompt}Usuário: {transcricao}\nAssistente: ["
@@ -188,6 +187,7 @@ def iniciar_sistema():
 
                 if is_falando:
                     if not gravando:
+                        cycle_start_time = time.perf_counter() # Início do ciclo de performance
                         logger.info("[ Capturando áudio... ]")
                         gravando = True
                     buffer_audio.append(bloco)
@@ -230,6 +230,11 @@ def iniciar_sistema():
                                     
                                     if texto_falado.strip():
                                         falar(texto_falado.strip(), voz_piper)
+                                    
+                                    # Medição final de latência
+                                    cycle_end_time = time.perf_counter()
+                                    total_ms = int((cycle_end_time - cycle_start_time) * 1000)
+                                    logger.info(f"⏱️ LATÊNCIA TOTAL: {total_ms}ms (da detecção à resposta)")
                                 else:
                                     logger.info("Gatilho detectado, mas a IA não encontrou comando válido.")
                             else:
